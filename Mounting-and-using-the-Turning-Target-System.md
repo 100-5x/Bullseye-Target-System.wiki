@@ -6,10 +6,10 @@ Powering the PCB: Most anything from 7-24v will work.  For portability, I use a 
 The easiset setup would be to use a solenoid with a pneumatic actuator, as it generally has "automatic return."  It also helps that air pressure can adjust the travel speed.  Simply hook up INPUT Power, and the solenoid to OUTPUT PWR.  When the device receives the commands from the BusllseyeMatch app, it will enable the OUTPUT PWR blocks and run your system.  The voltage in is the voltage out.  Beware!  Cost for me to send to you: $125 + shipping. 
 
 ## Stepper Motor Use
-You will need to supply constant power to both the board and the stepper motor driver at the same time.  You can use the trim pot to adjust the degree of turn +/- about 1/4 of a turn.  Cost: $200 + shipping
+You will need to supply constant power to both the board and the stepper motor driver at the same time.  You can use the trim pot to adjust the speed of the turn.  A switch will tell the system to turn clockwise or counterclockwise, depending on how you choose to mount it.  Because a stepper motor does not have a "home" position, the target will need to be facing you when you power it up.  It will always return to the position it is in on power-up.  Cost: $200 + shipping
 
 ![GunRange](https://github.com/100-5x/Bullseye-Target-System/blob/main/IMG_0835.jpeg)
 
 
 ## External Relay
-I wanted this to be as configurable as possible, so I added in a 3P Terminal block that supplies 12v +/- with a signal switch to allow someone to use an external relay module to make it more customized / extended.  When the system receives the "edge" command from the app, the SIG port goes "HIGH" and "face" the signal port is low.  Cost: $140 + shipping
+I wanted this to be as configurable as possible, so I added in a 3P Terminal block that supplies 5v +/- with a signal switch to allow someone to use an external relay module to make it more customized / extended.  When the system receives the "edge" command from the app, the SIG port goes "HIGH" and "face" the signal port is low.  Cost: $140 + shipping.  Let me know if you want a Solid State Relay (SSR) for switching 110v or a traditional relay for connecting Normally Open / Common / Normally closed to close a circuit of your choice.
