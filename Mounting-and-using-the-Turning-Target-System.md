@@ -8,7 +8,7 @@ The easiset setup would be to use a solenoid with a pneumatic actuator, as it ge
 ## Stepper Motor Use
 You will need to supply constant power to both the board and the stepper motor driver at the same time.  You can use the trim pot to adjust the speed of the turn.  A switch will tell the system to turn clockwise or counterclockwise, depending on how you choose to mount it.  A stepper motor does not have a "home" position, the target will need to be facing you when you power it up.  It will always return to the position it is in on power-up.  Cost: $200 + shipping (Stepper Motor, Motor Driver, mounting brackets included).
 
-![GunRange](https://github.com/100-5x/Bullseye-Target-System/blob/main/IMG_0835.jpeg)
+![GunRange](https://github.com/100-5x/Bullseye-Target-System/blob/main/photos/IMG_0835.jpeg)
 
 
 ## External Relay
