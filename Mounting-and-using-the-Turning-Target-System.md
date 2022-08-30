@@ -18,4 +18,4 @@ You will need a stepper motor driver ~$10: [Amazon](https://www.amazon.com/Jusnb
 
 
 ## External Relay
-I wanted this to be as configurable as possible, so I added in a 3P Terminal block that supplies 5v +/- with a signal switch to allow someone to use an external relay module to make it more customized / extended.  When the system receives the "edge" command from the app, the SIG port goes "LOW" and "face" the signal port is HIGH (low level trigger).  Cost: $140 + shipping.  Let me know if you want a Solid State Relay (SSR) for switching 110v or a traditional relay for connecting Normally Open / Common / Normally closed to close a circuit of your choice.
+I wanted this to be as configurable as possible, so I added in a 3P Terminal block that supplies 5v +/- with a signal switch to allow someone to use an external relay module to make it more customized / extended.  When the system receives the "edge" command from the app, the SIG port goes "LOW" and "face" the signal port is HIGH (low level trigger).  
