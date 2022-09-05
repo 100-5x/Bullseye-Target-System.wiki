@@ -18,4 +18,4 @@ You will need a stepper motor driver ~$10: [Amazon](https://www.amazon.com/Jusnb
 
 
 ## External Relay
-I wanted this to be as configurable as possible, so I added in a 3P Terminal block that supplies 5v +/- with a signal switch to allow someone to use an external relay module to make it more customized / extended.  When the system receives the "edge" command from the app, the SIG port goes "LOW" and "face" the signal port is HIGH (low level trigger).  
+I wanted this to be as configurable as possible, so I added in a 3P Terminal block that supplies 5v +/- with a signal switch to allow someone to use an external relay module to make it more customized / extended.  When the system receives the "edge" command from the app, the SIG port goes "LOW" and "face" the signal port is HIGH (low level trigger).  If you're only using the external relay option, you can power the PCB using the ESP32's MicroUSB port and a phone charger. 
