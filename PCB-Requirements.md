@@ -1,3 +1,5 @@
+If I don't supply you a kit, and you truly want to do this all on your own:
+
 Items you will need:
 
 1. NodeMCU ESP32s
@@ -5,9 +7,11 @@ Items you will need:
 3. (4) 2-hole screw terminals.  (1) 3-hole screw terminal
 4. IRFZ44N MOSFET
 5. 10k through Hole resistor
-6. 1k trim pot
+6. 220 ohm resistor
+7. 330 ohm resistor
+8. G3MB-202P-5VDC DC-AC PCB SSR
+6. 1k trim pot (x2)
 7. 7-24v DC-DC buck converter
 8. 1 - 16v 470µF cap
 9. 3 pole switch or jumpers
 
-I can bundle these items together for you if you need.
