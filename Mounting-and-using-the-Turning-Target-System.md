@@ -8,7 +8,7 @@ Powering the PCB: Most anything from 9-24v will work.  For portability, I use a 
 The easiset setup would be to use a solenoid with a pneumatic actuator, as it generally has "automatic return."  It also helps that air pressure can adjust the travel speed.  Simply hook up INPUT Power, and the solenoid to OUTPUT PWR.  When the device receives the commands from the BusllseyeMatch app, it will enable the OUTPUT PWR blocks and run your system.  The voltage in is the voltage out.  Beware! 
 
 ## Stepper Motor Use
-You will need to supply constant power to both the board and the stepper motor driver at the same time.  You can use the trim pot to adjust the speed of the turn.  A switch will tell the system to turn clockwise or counterclockwise, depending on how you choose to mount it.  A stepper motor does not have a "home" position, the target will need to be facing you when you power it up.  It will always return to the position it is in on power-up.  
+You will need to supply constant power to both the board and the stepper motor driver at the same time.  You can use the trim pot to adjust the speed of the turn.  A stepper motor does not have a "home" position, the target will need to be facing you when you power it up.  It will always return to the position it is in on power-up.  The trim pot for turn angle will allow you to chose stepping up to 800 micro steps and adjust until you get the results you're looking for.  It adjusts the steps from 50 - 210.
 
 A NEMA 17 motor should work just fine ~$15: [Amazon](https://www.amazon.com/STEPPERONLINE-Stepper-Bipolar-Connector-compatible/dp/B00PNEQKC0/ref=sr_1_3?crid=1R7096GM9B81D&keywords=Nema+17+motor&qid=1661866834&sprefix=nema+17+moto%2Caps%2C162&sr=8-3)
 
