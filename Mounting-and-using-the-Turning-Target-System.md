@@ -10,6 +10,12 @@ The easiset setup would be to use a solenoid with a pneumatic actuator, as it ge
 ## Stepper Motor Use
 You will need to supply constant power to both the board and the stepper motor driver at the same time.  You can use the trim pot to adjust the speed of the turn.  A stepper motor does not have a "home" position, the target will need to be facing you when you power it up.  It will always return to the position it is in on power-up.  The trim pot for turn angle will allow you to chose stepping up to 800 micro steps and adjust until you get the results you're looking for.  It adjusts the steps from 50 - 210.
 
+You need to connect DIR +/- on the board to DIR +/- on the Stepper Motor Driver (see below).
+You need to connect PUL +/- on the board to PUL +/- on the Stepper Motor Driver (see below).
+ENA can be left alone.
+
+To find the pairs of wires for your stepper motor, read this tutorial: https://vslot-poland.com/stepper-motor-connection
+
 A NEMA 17 motor should work just fine ~$15: [Amazon](https://www.amazon.com/STEPPERONLINE-Stepper-Bipolar-Connector-compatible/dp/B00PNEQKC0/ref=sr_1_3?crid=1R7096GM9B81D&keywords=Nema+17+motor&qid=1661866834&sprefix=nema+17+moto%2Caps%2C162&sr=8-3)
 
 You will need a stepper motor driver ~$10: [Amazon](https://www.amazon.com/Jusnboir-Stepper-Suitable-Engraving-Woodworking/dp/B09KN2TFXX/ref=sr_1_36?crid=1URMWLLM4MPE9&keywords=Nema+17&qid=1661866372&sprefix=nema+17%2Caps%2C196&sr=8-36)
@@ -18,4 +24,4 @@ You will need a stepper motor driver ~$10: [Amazon](https://www.amazon.com/Jusnb
 
 
 ## External Relay
-I wanted this to be as configurable as possible, so I added in a 3P Terminal block that supplies 5v +/- with a signal switch to allow someone to use an external relay module to make it more customized / extended.  When the system receives the "edge" command from the app, the SIG port goes "LOW" and "face" the signal port is HIGH (low level trigger).  If you're only using the external relay option, you can power the PCB using the ESP32's MicroUSB port and a phone charger. 
+I wanted this to be as configurable as possible, so I added in a 3P Terminal block that supplies 5v +/- with a signal switch to allow someone to use an external relay module to make it more customized / extended.  When the system receives the "edge" command from the app, the SIG port goes "LOW" and "face" the signal port is HIGH (low level trigger).  If you're only using the external relay option, you can power the PCB using the ESP32's MicroUSB port and a phone charger. The DC +/-, as part of the three pin screw terminal, goes to the respective +/- on the relay module.  SIG => Trigger. It might also be labeled as "IN";  See : https://www.amazon.com/HiLetgo-Channel-optocoupler-Support-Trigger/dp/B00LW15A4W/ref=sr_1_5?crid=35KBZ88OKQG2B&keywords=low+level+relay&qid=1665619706&qu=eyJxc2MiOiIwLjAwIiwicXNhIjoiMC4wMCIsInFzcCI6IjAuMDAifQ%3D%3D&sprefix=low+level+relay%2Caps%2C89&sr=8-5 for an example LOW LEVEL trigger relay.
