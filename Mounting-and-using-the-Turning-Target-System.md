@@ -16,8 +16,6 @@ You need to connect DIR +/- on the board to DIR +/- on the Stepper Motor Driver 
 You need to connect PUL +/- on the board to PUL +/- on the Stepper Motor Driver (see below).
 ENA can be left alone.
 
-To find the pairs of wires for your stepper motor, read this [tutorial](https://vslot-poland.com/stepper-motor-connection).
-
 Amazon List for supplies needed: [Bullseye TTS List](https://www.amazon.com/hz/wishlist/ls/1E4E2JYZZOTXX?ref_=wl_share).  Beyond this, you just need to create a "T" frame, I used dowel rods.
 
 ![GunRange](https://github.com/100-5x/Bullseye-Target-System/blob/main/photos/IMG_0835.jpeg)
@@ -29,6 +27,8 @@ Tip 2: If you use the above motor wiring is as follows:
 > * Green goes into A-
 > * Red goes into B+
 > * Blue into B-
+
+Tip 3: To find the pairs of wires for _a different_ stepper motor, read this [tutorial](https://vslot-poland.com/stepper-motor-connection).
 
 ## External Relay
 I wanted this to be as configurable as possible, so I added in a 3P Terminal block  (on the bottom of the board) that supplies 5v +/- with a signal switch to allow someone to use an external relay module to make it more customized / extended.  When the system receives the "edge" command from the app, the SIG port goes "LOW" and "face" the signal port is HIGH (low level trigger).  If you're only using the external relay option, you can power the PCB using the ESP32's MicroUSB port and a phone charger. The DC +/-, as part of the three pin screw terminal, goes to the respective +/- on the relay module.  SIG => Trigger. It might also be labeled as "IN";  See : [HiLetgo Low Trigger Relay](https://www.amazon.com/HiLetgo-Channel-optocoupler-Support-Trigger/dp/B00LW15A4W/ref=sr_1_5?crid=35KBZ88OKQG2B&keywords=low+level+relay&qid=1665619706&qu=eyJxc2MiOiIwLjAwIiwicXNhIjoiMC4wMCIsInFzcCI6IjAuMDAifQ%3D%3D&sprefix=low+level+relay%2Caps%2C89&sr=8-5) for an example LOW LEVEL trigger relay.  Watch humidity and time.  **Eventually**, the contact points will stick.  But they're inexpensive.  If you're at the range, give the relay a little tap and it'll free up.  Replace when you can.
