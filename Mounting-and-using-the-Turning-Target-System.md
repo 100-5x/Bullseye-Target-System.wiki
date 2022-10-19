@@ -10,7 +10,7 @@ Powering the PCB: Most anything from 9-24v will work.  For portability, I use a 
 The easiset setup would be to use a solenoid with a pneumatic actuator, as it generally has "automatic return."  It also helps that air pressure can adjust the travel speed.  Simply hook up INPUT Power, and the solenoid to OUT PWR.  When the device receives the commands from the BusllseyeMatch app, it will enable the OUT PWR blocks and run your system.  The voltage in is the voltage out.  Beware! 
 
 ## Stepper Motor Use
-You will need to supply constant power to both the board and the stepper motor driver at the same time.  You can use the trim pot to adjust the speed of the turn.  A stepper motor does not have a "home" position, the target will need to be facing you when you power it up.  It will always return to the position it is in on power-up.  The trim pot for turn angle will allow you to chose stepping up to 800 micro steps and adjust until you get the results you're looking for.  It adjusts the steps from 50 - 210. My default setup is 800 steps.  On the motor driver below, the first DIP switch is set to "On." 
+You will need to supply constant power to both the board and the stepper motor driver at the same time.  A stepper motor does not have a "home" position, the target will need to be facing you when you power it up.  It will always return to the position it is in on power-up.  
 
 You need to connect DIR +/- on the board to DIR +/- on the Stepper Motor Driver (see below).
 You need to connect PUL +/- on the board to PUL +/- on the Stepper Motor Driver (see below).
@@ -22,6 +22,7 @@ Amazon List for supplies needed: [Bullseye TTS List](https://www.amazon.com/hz/w
 
 ![GunRange](https://github.com/100-5x/Bullseye-Target-System/blob/main/photos/IMG_0835.jpeg)
 
+Tip: If you use the stepper motor driver from the list above, set the first switch to "ON" for 800 micro steps as a starting point.  There are adjustments on the board for speed and rotation.
 
 ## External Relay
 I wanted this to be as configurable as possible, so I added in a 3P Terminal block  (on the bottom of the board) that supplies 5v +/- with a signal switch to allow someone to use an external relay module to make it more customized / extended.  When the system receives the "edge" command from the app, the SIG port goes "LOW" and "face" the signal port is HIGH (low level trigger).  If you're only using the external relay option, you can power the PCB using the ESP32's MicroUSB port and a phone charger. The DC +/-, as part of the three pin screw terminal, goes to the respective +/- on the relay module.  SIG => Trigger. It might also be labeled as "IN";  See : [HiLetgo Low Trigger Relay](https://www.amazon.com/HiLetgo-Channel-optocoupler-Support-Trigger/dp/B00LW15A4W/ref=sr_1_5?crid=35KBZ88OKQG2B&keywords=low+level+relay&qid=1665619706&qu=eyJxc2MiOiIwLjAwIiwicXNhIjoiMC4wMCIsInFzcCI6IjAuMDAifQ%3D%3D&sprefix=low+level+relay%2Caps%2C89&sr=8-5) for an example LOW LEVEL trigger relay.  Watch humidity and time.  **Eventually**, the contact points will stick.  But they're inexpensive.  If you're at the range, give the relay a little tap and it'll free up.  Replace when you can.
