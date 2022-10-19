@@ -4,6 +4,8 @@ There are three different modes to my system.  Basic, Stepper Motor, External Re
 
 Powering the PCB: Most anything from 9-24v will work.  For portability, I use a Dewalt battery with a [Dock ~$10 on Amazon](https://www.amazon.com/Battery-Converter-Replacement-Compatible-Connector/dp/B08S6ZHT87/ref=sr_1_6?crid=2GR65H8BOTVJE&keywords=dewalt+battery+cradle&qid=1661265279&sprefix=dewalt+battery+cradle%2Caps%2C107&sr=8-6). See the image below! I've also used a [CCTV Power Pack ~$30 on Amazon]( https://www.amazon.com/TalentCell-Rechargeable-12000mAh-Multi-led-indicator/dp/B00ME3ZH7C/ref=sr_1_5?crid=32E4204WXPKGJ&keywords=12v+power+pack&qid=1661265086&sprefix=12v+power+pack%2Caps%2C181&sr=8-5).  Others have a more stationary target and use an old lawn mower 12v battery.
 
+Amazon List for supplies needed: [Bullseye TTS List](https://www.amazon.com/hz/wishlist/ls/1E4E2JYZZOTXX?ref_=wl_share).  Beyond this, you just need to create a "T" frame, I used dowel rods.
+
 ## Basic Use
 The easiset setup would be to use a solenoid with a pneumatic actuator, as it generally has "automatic return."  It also helps that air pressure can adjust the travel speed.  Simply hook up INPUT Power, and the solenoid to OUT PWR.  When the device receives the commands from the BusllseyeMatch app, it will enable the OUT PWR blocks and run your system.  The voltage in is the voltage out.  Beware! 
 
