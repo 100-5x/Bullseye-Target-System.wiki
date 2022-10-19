@@ -4,7 +4,7 @@ There are three different modes to my system.  Basic, Stepper Motor, External Re
 
 Powering the PCB: Most anything from 9-24v will work.  For portability, I use a Dewalt battery with a [Dock ~$10 on Amazon](https://www.amazon.com/Battery-Converter-Replacement-Compatible-Connector/dp/B08S6ZHT87/ref=sr_1_6?crid=2GR65H8BOTVJE&keywords=dewalt+battery+cradle&qid=1661265279&sprefix=dewalt+battery+cradle%2Caps%2C107&sr=8-6). See the image below! I've also used a [CCTV Power Pack ~$30 on Amazon]( https://www.amazon.com/TalentCell-Rechargeable-12000mAh-Multi-led-indicator/dp/B00ME3ZH7C/ref=sr_1_5?crid=32E4204WXPKGJ&keywords=12v+power+pack&qid=1661265086&sprefix=12v+power+pack%2Caps%2C181&sr=8-5).  Others have a more stationary target and use an old lawn mower 12v battery.
 
-Amazon List for supplies needed: [Bullseye TTS List](https://www.amazon.com/hz/wishlist/ls/1E4E2JYZZOTXX?ref_=wl_share).  Beyond this, you just need to create a "T" frame, I used dowel rods.
+
 
 ## Basic Use
 The easiset setup would be to use a solenoid with a pneumatic actuator, as it generally has "automatic return."  It also helps that air pressure can adjust the travel speed.  Simply hook up INPUT Power, and the solenoid to OUT PWR.  When the device receives the commands from the BusllseyeMatch app, it will enable the OUT PWR blocks and run your system.  The voltage in is the voltage out.  Beware! 
@@ -18,9 +18,7 @@ ENA can be left alone.
 
 To find the pairs of wires for your stepper motor, read this [tutorial](https://vslot-poland.com/stepper-motor-connection).
 
-A NEMA 17 motor should work just fine ~$15: [Amazon](https://www.amazon.com/STEPPERONLINE-Stepper-Bipolar-Connector-compatible/dp/B00PNEQKC0/ref=sr_1_3?crid=1R7096GM9B81D&keywords=Nema+17+motor&qid=1661866834&sprefix=nema+17+moto%2Caps%2C162&sr=8-3)
-
-You will need a stepper motor driver ~$10: [Amazon](https://www.amazon.com/Jusnboir-Stepper-Suitable-Engraving-Woodworking/dp/B09KN2TFXX/ref=sr_1_36?crid=1URMWLLM4MPE9&keywords=Nema+17&qid=1661866372&sprefix=nema+17%2Caps%2C196&sr=8-36)
+Amazon List for supplies needed: [Bullseye TTS List](https://www.amazon.com/hz/wishlist/ls/1E4E2JYZZOTXX?ref_=wl_share).  Beyond this, you just need to create a "T" frame, I used dowel rods.
 
 ![GunRange](https://github.com/100-5x/Bullseye-Target-System/blob/main/photos/IMG_0835.jpeg)
 
