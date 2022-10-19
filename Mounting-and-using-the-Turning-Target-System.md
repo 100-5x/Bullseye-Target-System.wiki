@@ -24,6 +24,12 @@ Amazon List for supplies needed: [Bullseye TTS List](https://www.amazon.com/hz/w
 
 Tip: If you use the stepper motor driver from the list above, set the first switch to "ON" for 800 micro steps as a starting point.  There are adjustments on the board for speed and rotation.
 
+Tip 2: If you use the above motor wiring is as follows:
+> * Black goes into A+
+> * Green goes into A-
+> * Red goes into B+
+> * Blue into B-
+
 ## External Relay
 I wanted this to be as configurable as possible, so I added in a 3P Terminal block  (on the bottom of the board) that supplies 5v +/- with a signal switch to allow someone to use an external relay module to make it more customized / extended.  When the system receives the "edge" command from the app, the SIG port goes "LOW" and "face" the signal port is HIGH (low level trigger).  If you're only using the external relay option, you can power the PCB using the ESP32's MicroUSB port and a phone charger. The DC +/-, as part of the three pin screw terminal, goes to the respective +/- on the relay module.  SIG => Trigger. It might also be labeled as "IN";  See : [HiLetgo Low Trigger Relay](https://www.amazon.com/HiLetgo-Channel-optocoupler-Support-Trigger/dp/B00LW15A4W/ref=sr_1_5?crid=35KBZ88OKQG2B&keywords=low+level+relay&qid=1665619706&qu=eyJxc2MiOiIwLjAwIiwicXNhIjoiMC4wMCIsInFzcCI6IjAuMDAifQ%3D%3D&sprefix=low+level+relay%2Caps%2C89&sr=8-5) for an example LOW LEVEL trigger relay.  Watch humidity and time.  **Eventually**, the contact points will stick.  But they're inexpensive.  If you're at the range, give the relay a little tap and it'll free up.  Replace when you can.
 
