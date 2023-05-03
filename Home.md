@@ -13,4 +13,5 @@ Using a Stepper Motor;
 Enabling an external realy module;
 See the [Wiki](https://github.com/100-5x/Bullseye-Target-System/wiki/Mounting-and-using-the-Turning-Target-System) for more details!
 
+If you don't want to build on your own, I have pre-soldered versions available for sale. 
 Email me at: smdial [@] alumni [dot] purdue [dot] edu
