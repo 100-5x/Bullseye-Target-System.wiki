@@ -12,11 +12,13 @@ The easiset setup would be to use a solenoid with a pneumatic actuator, as it ge
 ## Stepper Motor Use
 You will need to supply constant power to both the board and the stepper motor driver at the same time.  A stepper motor does not have a "home" position, the target will need to be facing you when you power it up.  It will always return to the position it is in on power-up.  
 
-You need to connect DIR +/- on the board to DIR +/- on the Stepper Motor Driver (see below).
-You need to connect PUL +/- on the board to PUL +/- on the Stepper Motor Driver (see below).
-ENA can be left alone.
+1. You need to connect DIR +/- on the board to DIR +/- on the Stepper Motor Driver (see below).
+1. You need to connect PUL +/- on the board to PUL +/- on the Stepper Motor Driver (see below).
+1. ENA can be left alone.
+2. Plug the 4 wires from the stepper motor into the stepper motor driver.  See color sequence below.
+3. Supply 9-24v to both the stepper motor driver and the board itself in input +/-.
 
-Amazon List for supplies needed: [Bullseye TTS List](https://www.amazon.com/hz/wishlist/ls/1E4E2JYZZOTXX?ref_=wl_share).  Beyond this, you just need to create a "T" frame, I used dowel rods.
+Amazon List for supplies needed: [Bullseye TTS List](https://www.amazon.com/hz/wishlist/ls/1E4E2JYZZOTXX?ref_=wl_share). 
 
 ![GunRange](https://github.com/100-5x/Bullseye-Target-System/blob/main/photos/IMG_0835.jpeg)
 
