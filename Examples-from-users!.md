@@ -2,6 +2,8 @@
 
 ![](https://github.com/100-5x/Bullseye-Target-System/blob/main/photos/IMG_4541.jpeg)
 
+![](https://github.com/100-5x/Bullseye-Target-System/blob/main/photos/landon.jpg)
+![](https://github.com/100-5x/Bullseye-Target-System/blob/main/photos/landon2.jpeg)
 
 ![](https://github.com/100-5x/Bullseye-Target-System/blob/main/photos/IMG_7866.jpeg)
 
