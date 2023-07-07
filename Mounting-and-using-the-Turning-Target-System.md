@@ -18,9 +18,9 @@ You will need to supply constant power to both the board and the stepper motor d
 2. Plug the 4 wires from the stepper motor into the stepper motor driver.  See color sequence below.
 3. Supply 9-24v to both the stepper motor driver and the board itself in input +/-.
 
-Amazon List for supplies needed: [Bullseye TTS List](https://www.amazon.com/hz/wishlist/ls/1E4E2JYZZOTXX?ref_=wl_share). 
+Amazon List for supplies needed: [Bullseye TTS List](https://www.amazon.com/hz/wishlist/ls/1E4E2JYZZOTXX?ref_=wl_share). The list uses a NEMA 23 motor, however, for indoor use, you can use a [NEMA 17](https://www.amazon.com/dp/B07TQS9ZL1/ref=sspa_dk_detail_4?psc=1&pd_rd_i=B07TQS9ZL1&pd_rd_w=fM9AV&content-id=amzn1.sym.f734d1a2-0bf9-4a26-ad34-2e1b969a5a75&pf_rd_p=f734d1a2-0bf9-4a26-ad34-2e1b969a5a75&pf_rd_r=K836GPED84B11Y09MNFF&pd_rd_wg=PSyUL&pd_rd_r=cfd1709c-84ca-4fd3-8af1-d63c1deaf0fc&s=hi&sp_csd=d2lkZ2V0TmFtZT1zcF9kZXRhaWw) (smaller, lighter motor). You will need to get a matching mounting bracket as well. 
 
-![GunRange](https://github.com/100-5x/Bullseye-Target-System/blob/main/photos/IMG_0835.jpeg)
+![](https://github.com/100-5x/Bullseye-Target-System/raw/main/photos/rangeUSA.jpeg)
 
 Tip: If you use the stepper motor driver from the list above, set the first switch to "ON" for 800 micro steps as a starting point.  There are adjustments on the board for speed and rotation.
 
