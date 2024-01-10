@@ -12,6 +12,7 @@ If you go stepper motor route:
 7. 7-24v DC-DC buck converter
 8. 1 - 16v 470µF cap
 9. 3 pole switch or jumpers
+10. 1k resistor
 
 For DC MOSFET "relay" option: 
 1. NodeMCU ESP32s
