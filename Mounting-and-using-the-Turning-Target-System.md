@@ -6,7 +6,7 @@ Powering the PCB: Most anything from 9-24v will work.  For portability, I use a 
 
 
 
-## Basic Use
+## Pneumatic / Actuator Use
 The easiset setup would be to use a solenoid with a pneumatic actuator, as it generally has "automatic return."  It also helps that air pressure can adjust the travel speed.  Simply hook up INPUT Power, and the solenoid to OUT PWR.  When the device receives the commands from the BusllseyeMatch app, it will enable the OUT PWR blocks and run your system.  The voltage in is the voltage out.  Beware! 
 
 ## Stepper Motor Use
