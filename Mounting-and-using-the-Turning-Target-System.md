@@ -10,15 +10,21 @@ Powering the PCB: Most anything from 9-24v will work.  For portability, I use a 
 The easiset setup would be to use a solenoid with a pneumatic actuator, as it generally has "automatic return."  It also helps that air pressure can adjust the travel speed.  Simply hook up INPUT Power, and the solenoid to OUT PWR.  When the device receives the commands from the BusllseyeMatch app, it will enable the OUT PWR blocks and run your system.  The voltage in is the voltage out.  Beware! 
 
 ## Stepper Motor Use
-You will need to supply constant power to both the board and the stepper motor driver at the same time.  A stepper motor does not have a "home" position, the target will need to be facing you when you power it up.  It will always return to the position it is in on power-up.  
+You will need to supply constant power to both the board and the stepper motor driver at the same time.  A stepper motor does not have a "home" position, the target will need to be facing you when you power it up.  It will always return to the position it is in on power-up. I would recommend you use 20 AWG solid wire.  Anything from 18-22 AWG will work. 
 
-1. You need to connect DIR +/- on the board to DIR +/- on the Stepper Motor Driver (see below).
-1. You need to connect PUL +/- on the board to PUL +/- on the Stepper Motor Driver (see below).
+1. You need to connect DIR +/- on the circuit board to DIR +/- on the Stepper Motor Driver (see below).
+1. You need to connect PUL +/- on the circuit board to PUL +/- on the Stepper Motor Driver (see below).
 1. ENA can be left alone.
 2. Plug the 4 wires from the stepper motor into the stepper motor driver.  See color sequence below.
+2. Set the Stepper Motor Driver to 4 microsteps [800 pulserev] (SW1 switch ON, all others off).
 3. Supply 9-24v to both the stepper motor driver and the board itself in input +/-.
+4. The circuit board has two potentiometers on it.  It will allow you to fine tune to the turn angle and the speed.  
 
-Amazon List for supplies needed: [Bullseye TTS List](https://www.amazon.com/hz/wishlist/ls/1E4E2JYZZOTXX?ref_=wl_share). The list uses a NEMA 23 motor, however, for indoor use, you can use a [NEMA 17](https://www.amazon.com/dp/B07TQS9ZL1/ref=sspa_dk_detail_4?psc=1&pd_rd_i=B07TQS9ZL1&pd_rd_w=fM9AV&content-id=amzn1.sym.f734d1a2-0bf9-4a26-ad34-2e1b969a5a75&pf_rd_p=f734d1a2-0bf9-4a26-ad34-2e1b969a5a75&pf_rd_r=K836GPED84B11Y09MNFF&pd_rd_wg=PSyUL&pd_rd_r=cfd1709c-84ca-4fd3-8af1-d63c1deaf0fc&s=hi&sp_csd=d2lkZ2V0TmFtZT1zcF9kZXRhaWw) (smaller, lighter motor). You will need to get a matching mounting bracket as well. 
+Amazon List for supplies needed: [Bullseye TTS List](https://www.amazon.com/hz/wishlist/ls/1E4E2JYZZOTXX?ref_=wl_share). The list uses a NEMA 23 motor.  Depending on your needs, there are other options.  Stepper motors come in variety of sizes (NEMA 17, NEMA 23, NEMA 34, etc) and holding torque ( 1.2Nm, 2.4Nm, etc).  Any 4 wire, 1.8 deg. step angle(200 steps/rev) will work.  If you are building this for outdoor use in higher wind areas, use a larger motor. Larger motor has more power (strength), but comes at a cost (weight, power drain on battery).
+
+For our indoor league, we use [NEMA 17](https://www.amazon.com/dp/B07TQS9ZL1/ref=sspa_dk_detail_4?psc=1&pd_rd_i=B07TQS9ZL1&pd_rd_w=fM9AV&content-id=amzn1.sym.f734d1a2-0bf9-4a26-ad34-2e1b969a5a75&pf_rd_p=f734d1a2-0bf9-4a26-ad34-2e1b969a5a75&pf_rd_r=K836GPED84B11Y09MNFF&pd_rd_wg=PSyUL&pd_rd_r=cfd1709c-84ca-4fd3-8af1-d63c1deaf0fc&s=hi&sp_csd=d2lkZ2V0TmFtZT1zcF9kZXRhaWw) (smaller, lighter motor). And it's matching [mounting](https://a.co/d/01FdAErU) bracket as well. 
+
+For higher wind areas, others have used this: (https://a.co/d/03fc1spV).  
 
 ![](https://github.com/100-5x/Bullseye-Target-System/raw/main/photos/rangeUSA.jpeg)
 
